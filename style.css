@@ -1,0 +1,169 @@
+/* Basic styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+}
+
+
+/* Navigation bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #142850;
+    color: white;
+
+    padding: 20px 8%;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+/* Hero Section */
+
+.hero {
+    min-height: 400px;
+
+    background: linear-gradient(
+        135deg, #142850, #27496d
+    );
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+
+    background-color: #00a8cc;
+    color: white;
+
+    padding: 12px 25px;
+    text-decoration: none;
+
+    border-radius: 5px;
+}
+
+
+/* Features Section */
+
+.features {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 30px;
+    color: #142850;
+    margin-bottom: 30px;
+}
+
+.feature-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.feature-card {
+    background-color: white;
+
+    padding: 30px 15px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 3px 10px
+        rgba(0, 0, 0, 0.1);
+}
+
+.feature-card h3 {
+    color: #27496d;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    line-height: 1.5;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #142850;
+    color: white;
+
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .nav-links a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 25px;
+    }
+}
